@@ -1,0 +1,5 @@
+.vs/
+*.vsdx
+__pycache__/
+*.pyc
+chromedriver.exe
